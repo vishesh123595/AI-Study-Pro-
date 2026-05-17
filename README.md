@@ -37,9 +37,9 @@ This project is designed to help students:
 
 ---
 
-## 🤝 Contribution
+## 🤝 Try It Out
 
-Feel free to fork and improve the project.
+https://ai-study-pro.onrender.com
 
 ---
 
